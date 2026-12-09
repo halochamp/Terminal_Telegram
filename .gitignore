@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# Local secrets & runtime state (never commit)
+config.json
+.env
+chat_id
+state/
+inbox/
+logs/

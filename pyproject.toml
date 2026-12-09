@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "terminal-telegram"
+version = "0.1.0"
+description = "Private Telegram bridge for macOS Terminal and Windows Terminal (designed for CLI AI agents like Claude Code, Codex, and Antigravity CLI)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+markdown = ["telegramify-markdown>=0.5"]
+
+[project.scripts]
+terminal-telegram = "terminal_telegram.cli:main"
+terminal-telegram-reply = "terminal_telegram.reply:main"
+
+[tool.setuptools.packages.find]
+include = ["terminal_telegram*"]

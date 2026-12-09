@@ -1,0 +1,22 @@
+{
+  "mode": "auto",
+  "chat_id": "123456789",
+  "bot_token_env": "TERMINAL_TELEGRAM_BOT_TOKEN",
+  "keychain_service": "terminal-telegram-bot-token",
+  "reply_command": "terminal-telegram-reply",
+  "channel_label": "Terminal channel",
+  "max_age_seconds": 120,
+  "max_text_length": 1500,
+  "passcode_enabled": false,
+  "passcode_idle_seconds": 7200,
+  "cutout_file": "",
+  "macos": {
+    "terminal_app": "Terminal",
+    "paste_delay_seconds": 0.6
+  },
+  "windows": {
+    "window_title_hints": ["Windows Terminal", "PowerShell", "Command Prompt", "cmd.exe"],
+    "paste_shortcut": "ctrl+v",
+    "paste_delay_seconds": 0.4
+  }
+}
